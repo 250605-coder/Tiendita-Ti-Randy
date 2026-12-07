@@ -17,3 +17,12 @@ display: flex;
     gap: 50px;
   
 }
+.contenedor{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: 5px solid black;
+    padding: 10px;
+    height: 300px;
+    
+}
