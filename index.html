@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,24 +7,38 @@
     <link rel="stylesheet" href="sytiles.css">
 </head>
 <body>
-    <h1>Binevenido ala tiendita del tio Randy</h1>
+
+    <h1>Bienvenido a la tiendita del tio Randy</h1>
+
     <div class="cajagit">
+
         <div class="caja0" id="linea">
-        <img src="_102469653_gettyimages-962792890.jpg.webp" alt="" width="300" height="200">
-        <h1>Tiendita Tio Randy</h1>
+            <img src="_102469653_gettyimages-962792890.jpg.webp" alt="" width="300" height="200">
+            <h1>Tiendita Tio Randy</h1>
+        </div>
+
+        <div class="caja2">
+            <ul>
+                <li onclick="mostrarHome()" style="cursor: pointer;">Home</li>
+                <li>Informacion</li>
+                <li>Productos</li>
+                <li>Categorias</li>
+                <li>Contacto</li>
+            </ul>
+        </div>
+
+        <div class="contenedor" id="contenido">
+            Productos de Tio Randy
+        </div>
+
     </div>
-    <div class="caja2">
-        <ul>
-            <li>Home</li>
-            <li>Informacion</li>
-            <li>Productos</li>
-            <li>Categorias</li>
-            <li>Contacto</li>
-        </ul>
-    </div>
-    <div class="contenedor">
-        Productos de Tio Randy
-    </div>
-     </div>
+
+    <script>
+        function mostrarHome() {
+            document.getElementById("contenido").innerHTML =
+                "<h2>Inicio</h2><p>Bienvenido a la tiendita del Tio Randy. Encuentra tus productos favoritos al mejor precio.</p>";
+        }
+    </script>
+
 </body>
 </html>
