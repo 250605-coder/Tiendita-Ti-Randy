@@ -22,7 +22,7 @@
             <ul>
                 <li onclick="mostrarHome()" style="cursor: pointer;">Home</li>
                 <li onclick="mostrarInformacion()" style="cursor: pointer;">Informacion</li>
-                <li>Productos</li>
+                <li onclick="mostrarProductos()" style="cursor: pointer;">Productos</li>
                 <li>Categorias</li>
                 <li>Contacto</li>
             </ul>
@@ -43,6 +43,11 @@
         function mostrarInformacion() {
             document.getElementById("contenido").innerHTML =
                 "<h2>Informacion</h2><p>Somos una tiendita dedicada a ofrecer productos de calidad y una buena atencion a nuestros clientes.</p>";
+        }
+
+        function mostrarProductos() {
+            document.getElementById("contenido").innerHTML =
+                "<h2>Productos</h2><p>Contamos con refrescos, papas, dulces, galletas y productos de abarrotes.</p>";
         }
     </script>
 
