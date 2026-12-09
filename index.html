@@ -24,7 +24,7 @@
                 <li onclick="mostrarInformacion()" style="cursor: pointer;">Informacion</li>
                 <li onclick="mostrarProductos()" style="cursor: pointer;">Productos</li>
                 <li onclick="mostrarCategorias()" style="cursor: pointer;">Categorias</li>
-                <li>Contacto</li>
+                <li onclick="mostrarContacto()" style="cursor: pointer;">Contacto</li>
             </ul>
         </div>
 
@@ -53,6 +53,11 @@
         function mostrarCategorias() {
             document.getElementById("contenido").innerHTML =
                 "<h2>Categorias</h2><p>Bebidas, botanas, dulces, abarrotes y productos de limpieza.</p>";
+        }
+
+        function mostrarContacto() {
+            document.getElementById("contenido").innerHTML =
+                "<h2>Contacto</h2><p>Visitanos en la tiendita del Tio Randy. Estamos para atenderte.</p>";
         }
     </script>
 
