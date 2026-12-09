@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -20,7 +21,7 @@
         <div class="caja2">
             <ul>
                 <li onclick="mostrarHome()" style="cursor: pointer;">Home</li>
-                <li>Informacion</li>
+                <li onclick="mostrarInformacion()" style="cursor: pointer;">Informacion</li>
                 <li>Productos</li>
                 <li>Categorias</li>
                 <li>Contacto</li>
@@ -37,6 +38,11 @@
         function mostrarHome() {
             document.getElementById("contenido").innerHTML =
                 "<h2>Inicio</h2><p>Bienvenido a la tiendita del Tio Randy. Encuentra tus productos favoritos al mejor precio.</p>";
+        }
+
+        function mostrarInformacion() {
+            document.getElementById("contenido").innerHTML =
+                "<h2>Informacion</h2><p>Somos una tiendita dedicada a ofrecer productos de calidad y una buena atencion a nuestros clientes.</p>";
         }
     </script>
 
